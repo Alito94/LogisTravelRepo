@@ -1,0 +1,17 @@
+{
+  "OrderID": 10245,
+  "Address": "Av. Corrientes 1234, CABA",
+  "Status": "En tránsito",
+  "Articles": [
+    {
+      "Name": "Batería de litio portátil",
+      "Quantity": 1,
+      "Dangerous": true
+    },
+    {
+      "Name": "Cable USB-C",
+      "Quantity": 2,
+      "Dangerous": false
+    }
+  ]
+}
